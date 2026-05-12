@@ -1,0 +1,17 @@
+{
+  "name": "srca-live-bridge",
+  "version": "1.0.0",
+  "description": "SRCA live-call message bridge for translate.nubd.ai",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
